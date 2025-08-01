@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #ffffff;    /* ⬅ pure white */
+}
+
+/* Optional: keep text dark enough on white */
+@layer base {
+  body { @apply text-gray-900; }
+}
+
+/* Card text clamp utility (unchanged) */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

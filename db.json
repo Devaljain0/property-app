@@ -1,0 +1,82 @@
+{
+  "properties": [
+    {
+      "id": 1,
+      "name": "Green Acres Villa",
+      "type": "Villa",
+      "location": "Bangalore",
+      "price": 12000000,
+      "description": "Spacious 4-BHK villa with garden.",
+      "image": "",
+      "lat": 12.9716,
+      "lng": 77.5946
+    },
+    {
+      "id": 2,
+      "name": "Skyline Heights Apartment",
+      "type": "Apartment",
+      "location": "Mumbai",
+      "price": 9500000,
+      "description": "Modern 3-bed apartment on the 18th floor with sea view and clubhouse access.",
+      "image": "https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg",
+      "lat": 19.076,
+      "lng": 72.8777
+    },
+    {
+      "id": 3,
+      "name": "Serenity Cottage",
+      "type": "Cottage",
+      "location": "Ooty",
+      "price": 6500000,
+      "description": "Cozy 2-bed cottage surrounded by tea gardens—perfect holiday home.",
+      "image": "https://www.shutterstock.com/image-photo/house-suburb-residential-outdoor-suburban-600nw-2443619845.jpg",
+      "lat": 11.4064,
+      "lng": 76.6932
+    },
+    {
+      "id": 4,
+      "name": "Tech Hub Studio",
+      "type": "Studio",
+      "location": "Hyderabad",
+      "price": 4200000,
+      "description": "Compact studio near HITEC City, ideal for young professionals.",
+      "image": "https://static.squareyards.com/resources/images/bangalore/project-image/prestige-featherlite-tech-hub-project-project-large-image1.jpg",
+      "lat": 17.4579,
+      "lng": 78.3158
+    },
+    {
+      "id": 5,
+      "name": "Palm Grove Bungalow",
+      "type": "Bungalow",
+      "location": "Goa",
+      "price": 18500000,
+      "description": "4-bed beachfront bungalow with private pool and palm-lined driveway.",
+      "image": "https://thumbs.dreamstime.com/b/spectacular-beach-front-homes-laguna-beach-california-image-shows-location-brooks-street-south-80036315.jpg",
+      "lat": 15.2993,
+      "lng": 74.124
+    },
+    {
+      "id": 6,
+      "name": "Countryside Farmhouse",
+      "type": "Farmhouse",
+      "location": "Pune",
+      "price": 15500000,
+      "description": "6-acre farmhouse with orchards, stables, and a natural pond.",
+      "image": "https://thumbs.dreamstime.com/b/large-farm-country-house-spring-green-landscape-29215407.jpg",
+      "lat": 18.5204,
+      "lng": 73.8567
+    },
+    {
+      "id": 7,
+      "name": "Lakeview Duplex",
+      "type": "Duplex",
+      "location": "Udaipur",
+      "price": 9800000,
+      "description": "3-bed duplex overlooking Fateh Sagar Lake; rooftop terrace included.",
+      "image": "https://media.gettyimages.com/id/1333613127/photo/lakefront-luxury-property-on-sunny-day-of-summer.jpg?s=612x612&w=gi&k=20&c=4Ul_FKJ-7wVP3wD1GX3__cIb1iyn35_UAxzBSftmB6g=",
+      "lat": 24.5854,
+      "lng": 73.7125
+    }
+    
+  ]
+}
